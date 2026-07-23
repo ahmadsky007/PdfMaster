@@ -1,0 +1,4 @@
+aiogram>=3.15
+pymupdf>=1.24
+pillow>=10
+python-dotenv>=1.0
