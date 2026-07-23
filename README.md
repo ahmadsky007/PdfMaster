@@ -1,7 +1,16 @@
 # 📄 PDFMaster
 
+![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
+![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white)
+![PyMuPDF](https://img.shields.io/badge/PDF%20engine-PyMuPDF-EA4C1E)
+![Cloud Run](https://img.shields.io/badge/Deploy-Google%20Cloud%20Run-4285F4?logo=googlecloud&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-3DA639.svg)
+![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
+
 iLovePDF, brought straight into Telegram. Send a PDF, tap an operation, get the
 result back in seconds — no websites, no uploads to third parties, no ads.
+
+> **Try it:** [@ilovepdfmaster_bot](https://t.me/ilovepdfmaster_bot)
 
 ## Features
 
